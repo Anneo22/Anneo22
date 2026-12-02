@@ -1,4 +1,9 @@
-<p><a href="https://emanuelegrusso.com"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/top.svg?v=2026-11-28" width="600" alt="Emanuele Russo's sky, as on his website, with a gravitational lens in the middle: the constellation Gemini draws itself from its star Castor, and its light runs down into Castor's signature and becomes its teal line; the Castor mark turns once and Chip the beaver wags his tail"></a></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/flight-poster.svg?v=2026-12-02">
+  <img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/flight.svg?v=2026-12-02" width="600" alt="Emanuele Russo's blue e on a starry sky. A small plane takes off from the e and flies one smooth curve down into Castor's box below, where its blue trail turns teal and becomes the line under Castor's name and its motto, we give a dam.">
+</picture>
+
+[My website](https://emanuelegrusso.com) · [Castor](https://abcastor.com)
 
 I build software because something annoyed me first. Most of it I make at [Castor](https://abcastor.com), the studio I co-founded with Edoardo Avenia in Torino: its tools are built for its own use first, then published on [github.com/ABCastor](https://github.com/ABCastor). A few are just mine.
 
