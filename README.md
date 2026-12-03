@@ -1,9 +1,9 @@
+<a href="https://emanuelegrusso.com">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/flight-poster.svg?v=2026-12-02">
-  <img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/flight.svg?v=2026-12-02" width="600" alt="Emanuele Russo's blue e on a starry sky. A small plane takes off from the e and flies one smooth curve down into Castor's box below, where its blue trail turns teal and becomes the line under Castor's name and its motto, we give a dam.">
+  <img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/flight.svg?v=2026-12-02" width="600" alt="Emanuele Russo's blue e on a starry sky. A small plane takes off from the e and flies one smooth curve down into Castor's box below, where its blue trail turns teal and becomes the line under Castor's name and its motto, we give a dam. Links to his website, emanuelegrusso.com.">
 </picture>
-
-[My website](https://emanuelegrusso.com) · [Castor](https://abcastor.com)
+</a>
 
 I build software because something annoyed me first. Most of it I make at [Castor](https://abcastor.com), the studio I co-founded with Edoardo Avenia in Torino: its tools are built for its own use first, then published on [github.com/ABCastor](https://github.com/ABCastor). A few are just mine.
 
@@ -20,7 +20,7 @@ Everything else, from a TickTick app for Garmin watches to a check that keeps pe
 
 <p><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/come-say-hi.svg" height="44" alt="Come say hi"></p>
 
-<p><a href="https://github.com/Anneo22"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-github.svg" width="200" height="46" alt="GitHub: Anneo22"></a> <a href="https://www.linkedin.com/in/emanuele-russo-656a10199"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-linkedin.svg" width="200" height="46" alt="LinkedIn: Emanuele Russo"></a> <a href="https://t.me/Salpetto"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-telegram.svg" width="200" height="46" alt="Telegram: @Salpetto"></a><br>
+<p><a href="https://abcastor.com"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-castor.svg?v=2026-12-03" width="200" height="46" alt="Castor: abcastor.com"></a> <a href="https://www.linkedin.com/in/emanuele-russo-656a10199"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-linkedin.svg" width="200" height="46" alt="LinkedIn: Emanuele Russo"></a> <a href="https://t.me/Salpetto"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-telegram.svg" width="200" height="46" alt="Telegram: @Salpetto"></a><br>
 <a href="https://bsky.app/profile/emanuelegrusso.com"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-bluesky.svg" width="200" height="46" alt="Bluesky: @emanuelegrusso.com"></a> <img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/contact-signal.svg" width="200" height="46" alt="Signal username: Anneo.22"></p>
 
 <p><a href="https://emanuelegrusso.com"><img src="https://raw.githubusercontent.com/Anneo22/Anneo22/main/docs/site-card.svg" width="560" alt="emanuelegrusso.com: my website, with works, writing, and what I'm doing now"></a></p>

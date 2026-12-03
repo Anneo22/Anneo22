@@ -1,8 +1,9 @@
 """Build the profile's pictures from the website's own sources.
 
-    uv run --with fonttools --with brotli --with uharfbuzz python scripts/build_assets.py <site-round3-folder>
+    uv run --with fonttools --with brotli --with uharfbuzz python scripts/build_assets.py <site-round3-folder> <castor-identity-folder>
 
 <site-round3-folder> is the website's source folder (the one holding c_build.py, c/fonts and icons/mark).
+<castor-identity-folder> is Castor's identity source (the one holding logo/castor.svg), for the studio's asterisk.
 Everything is drawn with the site's fonts turned into outlines, because an SVG shown through <img> cannot load
 a web font. Each picture carries its own light and dark colours, so one plain <img> serves both GitHub themes.
 
@@ -23,6 +24,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 SITE = Path(sys.argv[1])
+IDENTITY = Path(sys.argv[2])
 OUT = Path(__file__).resolve().parent.parent / "docs"
 
 # The site's About page, measured in the browser (computed styles, light and dark).
@@ -79,10 +81,18 @@ def themed(light_rules, dark_rules, extra=""):
 def site_icons():
     src = (SITE / "c_build.py").read_text()
     out = {}
-    for name in ("GH_SVG", "LI_SVG", "TG_SVG", "BS_SVG", "SG_SVG"):
+    for name in ("LI_SVG", "TG_SVG", "BS_SVG", "SG_SVG"):
         raw = re.search(rf"^{name} = '(.*)'$", src, re.M).group(1)
         out[name] = re.search(r"<svg[^>]*>(.*)</svg>", raw).group(1)
     return out
+
+
+def castor_asterisk():
+    """Castor's asterisk alone, the human half of the studio's mark, drawn like the other icons: one shape in ink.
+    Its thin arms carry less ink than a filled glyph, so it is set 1.2 times larger about its centre to match them."""
+    svg = (IDENTITY / "logo" / "castor.svg").read_text()
+    d = re.findall(r'<path d="([^"]+)" fill="#C4552A"/>', svg)[-1]
+    return f'<g transform="translate(12 12) scale(1.2) translate(-12 -12)"><path fill="currentColor" d="{d}"/></g>'
 
 
 def site_facts():
@@ -94,9 +104,9 @@ def site_facts():
     bluesky = re.search(r'^BLUESKY = \("([^"]+)", "([^"]+)"\)', c_build, re.M).groups()
     signal = re.search(r'^SIGNAL_USER = "([^"]+)"', c_build, re.M).group(1)
     telegram = re.search(r"C\.URL\['telegram'\], 'Telegram', '([^']+)'", c_build).group(1)
-    github = urls["github"].rstrip("/").rsplit("/", 1)[1]
+    castor = urls["castor"].split("//", 1)[1].rstrip("/")
     site = re.search(r'^SITE = "https://([^"]+)"', c_build, re.M).group(1)
-    return dict(name=name, github=github, telegram=telegram, bluesky=bluesky[1], signal=signal, site=site)
+    return dict(name=name, castor=castor, telegram=telegram, bluesky=bluesky[1], signal=signal, site=site)
 
 
 def contact(face_n, face_h, icon, name, handle, label):
@@ -199,7 +209,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     f = site_facts()
     rows = [
-        ("github", icons["GH_SVG"], "GitHub", f["github"]),
+        ("castor", castor_asterisk(), "Castor", f["castor"]),
         ("linkedin", icons["LI_SVG"], "LinkedIn", f["name"]),
         ("telegram", icons["TG_SVG"], "Telegram", f["telegram"]),
         ("bluesky", icons["BS_SVG"], "Bluesky", f["bluesky"]),
